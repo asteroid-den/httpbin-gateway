@@ -1,5 +1,5 @@
-from . import health, html, json
+from . import health, html, json, stream
 
-routers = tuple(area.router for area in (health, json, html))
+routers = tuple(area.router for area in (health, json, html, stream))
 
 __all__ = ("routers",)
