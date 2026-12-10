@@ -1,5 +1,5 @@
-from . import health
+from . import health, json
 
-routers = tuple(area.router for area in (health,))
+routers = tuple(area.router for area in (health, json))
 
 __all__ = ("routers",)
